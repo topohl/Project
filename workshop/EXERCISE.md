@@ -1,3 +1,4 @@
+# hirdr
 # GitHub exercises
 
 Work in pairs for the browser exercises. Use one GitHub account per person, and swap the contributor/reviewer roles after the first pull request.
